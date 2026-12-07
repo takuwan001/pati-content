@@ -2473,5 +2473,45 @@
     "detail": "2026年11月23日、ランスのサンス会議場で「トロフィー・ミル・フランス」の全国決勝が開催された。17校・20チーム・40人の学生が参加し、国家最優秀職人賞(MOF)保持者や星付きシェフら28人の専門家が審査を担当した。料理・製菓部門では、フェランディ・パリのレア・デュポン氏とレオナルド・パヴォーネ氏のチームが優勝した。次は2027年4月5日に国際決勝が予定されており、フランスの製菓教育の裾野の広さを感じさせる大会となっている。",
     "url": "https://www.journaldespalaces.com/communique-80214-france-recompenses-remises-de-prix-concours-gastronomie-trophee-mille-france-2026-gagnants-de-la-finale-france.html",
     "image": "images/auto20261206-1.jpg"
+  },
+  {
+    "id": "auto20261207-1",
+    "cat": "collection",
+    "country": "france",
+    "addedAt": "2026-12-07",
+    "source": "Gault&Millau",
+    "time": "2026年12月(公開)",
+    "title": "ゴー・エ・ミヨーが選ぶ、50ユーロ以下で楽しめる2026年クリスマス・ビュッシュ7選",
+    "summary": "高額な名店ビュッシュに頼らずとも楽しめる、予算を抑えたクリスマス・ビュッシュの最新セレクションをゴー・エ・ミヨーが発表した。",
+    "detail": "カカオ専門店「シャポン」によるグルテンフリーの「カカオ・レール&カラメル」(48ユーロ)や、ショコラトリー「ボナ」がパティシエ、オマール・ロブレス氏と手がけたパン・デピス風味の一本(32ユーロ)など、名店の技が詰まった7本を紹介している。ヴェルサイユのウォルドーフ・アストリアでシェフ、エディ・ベンガネム氏が手がける伝統的な解釈の一本や、ジャン=ポール・エヴァンによる栗とカシス・ヴィオレットのアイスビュッシュなど、価格を抑えつつも個性豊かな品が並ぶ。",
+    "url": "https://fr.gaultmillau.com/fr/news/les-plus-belles-buches-de-noel-2026-a-moins-de-50-euros-signees-par-des-chefs-patissiers",
+    "image": "images/auto20261207-1.png"
+  },
+  {
+    "id": "auto20261207-2",
+    "cat": "craft",
+    "country": "france",
+    "addedAt": "2026-12-07",
+    "source": "Gault&Millau",
+    "time": "2026年12月(公開)",
+    "title": "ゴー・エ・ミヨーが選ぶ、ギフトにおすすめのフランス高級ショコラトリー24選",
+    "summary": "地方ごとに異なる個性を持つ、フランス全土の優れたチョコレート専門店をゴー・エ・ミヨーが地域別にセレクトした。",
+    "detail": "パリの老舗「ア・ラ・メール・ド・ファミーユ」や、ブラジル産カカオを使う「ラ・ブリガドリー」、1948年創業のノルマンディーの老舗「クルイゼル」、ブルターニュの食材を取り入れる「ヨアン・デュボワ」など、定番から個人店まで地域色豊かな24店を紹介している。素朴な郷土の味から前衛的な発想まで、フランスのショコラティエの多様さが伝わる内容になっている。",
+    "url": "https://fr.gaultmillau.com/fr/news/les-meilleures-maisons-de-chocolat-pour-un-cadeau-gourmand-inoubliable",
+    "image": "images/auto20261207-2.png"
+  },
+  {
+    "id": "auto20261207-3",
+    "cat": "people",
+    "country": "france",
+    "addedAt": "2026-12-07",
+    "person": "アレクサンドル・ロレ",
+    "source": "Tendance Hôtellerie",
+    "time": "2026年12月1日発表",
+    "title": "29歳のアレクサンドル・ロレ氏、名店「ラ・トゥール・ダルジャン」の新シェフパティシエに就任",
+    "summary": "複数の名店で経験を積んだ若手パティシエが、パリの老舗レストラン「ラ・トゥール・ダルジャン」の菓子部門を新たに任された。",
+    "detail": "アンジェで製菓を学んだアレクサンドル・ロレ氏は、ラ・バスティード・サン=アントワーヌやル・カンズィエム、ル・グラン・ヴェフール、ミラズール、ルレ・ベルナール・ロワゾーといった名店で経験を積んできた。レストラン「エピソード/フォゴ」の開業時に初めてシェフパティシエを務め、今回はシェフ、ヤニック・フランク氏とともに、ガストロノミーの一皿とブティック菓子の両方を担う立場でラ・トゥール・ダルジャンに加わる。自らの仕事を「食べられる時計職人」と表現しているのも印象的である。",
+    "url": "https://www.tendancehotellerie.fr/articles-breves/communique-de-presse/26178-article/alexandre-lauret-nouveau-visage-de-la-patisserie-de-la-tour-d-argent",
+    "image": null
   }
 ]
