@@ -2720,5 +2720,61 @@
     "detail": "パリ8区にある「ラ・メゾン・エリゼ」で、エリゼ宮の厨房チームが手がけたパネトーネが限定販売されている。イタリア菓子であるパネトーネに、オレンジのコンフィとチョコレートを組み合わせ、フランスらしい上品さを加えた仕立てが特徴。大統領府の厨房という異色の発信源から生まれた、伝統と遊び心を兼ね備えた一品となっている。",
     "url": "https://www.elysee.fr/maison-elysee/2026/12/07/ou-trouver-un-panettone-de-chef-dans-le-8e-arrondissement-de-paris",
     "image": "images/auto20261212-3.jpg"
+  },
+  {
+    "id": "auto20261213-1",
+    "cat": "collection",
+    "country": "france",
+    "addedAt": "2026-12-13",
+    "person": "アンヌ・コリュブル",
+    "source": "Paris Gourmand",
+    "time": "2027年1月2日〜31日(エピファニー)",
+    "title": "ペニンシュラ・パリ、アンヌ・コリュブルが「畑のパン」をイメージしたガレット・デ・ロワを発表",
+    "summary": "パン・ド・カンパーニュの香りを着想源にした、2027年公現祭向けの新作ガレットが登場。",
+    "detail": "ゴー・エ・ミヨーの「2026年パティシエ・オブ・ザ・イヤー」アンヌ・コリュブル氏が手がける新作「ル・パン・デ・モワソン(畑のパン)」。パン・ド・カンパーニュを思わせるフイユタージュに、アーモンドのフランジパーヌと、こんがり焼いたパンのプラリネを合わせています。8人分90ユーロで、2027年1月2日から31日まで店頭受け取り限定で販売されます。",
+    "url": "https://www.parisgourmand.com/galettes-des-rois-de-l-epiphanie/le-peninsula-paris-le-pain-des-moissons-une-galette-des-rois-imaginee-par-anne-coruble.html",
+    "image": "images/auto20261213-1.jpg"
+  },
+  {
+    "id": "auto20261213-2",
+    "cat": "collection",
+    "country": "france",
+    "addedAt": "2026-12-13",
+    "person": "ブノワ・カステル",
+    "source": "Paris Gourmand",
+    "time": "2027年1月(エピファニー)",
+    "title": "「世界最優秀製菓人」ブノワ・カステル、伝統派の2027年ガレット・デ・ロワを発表",
+    "summary": "AOP純バターの逆折りパイ生地に、マダガスカル産バニラを効かせた正統派フランジパーヌのガレットが登場。",
+    "detail": "2026年「World Confectioner of the Year」に選ばれたブノワ・カステル氏が、パリ11区・20区の店舗で2027年公現祭向けのガレットを発表しました。意外性のある素材を加えず、AOP純バターを使った逆折りパイ生地と、マダガスカル産バニラ風味のフランジパーヌという伝統的な組み合わせにこだわっています。個人用4.50ユーロ、4〜6人用(22cm)29.50ユーロ、6〜8人用(26cm)38.50ユーロの3サイズで展開されます。",
+    "url": "https://www.parisgourmand.com/galettes-des-rois-de-l-epiphanie/galette-rois-benoit-castel-2027.html",
+    "image": "images/auto20261213-2.jpg"
+  },
+  {
+    "id": "auto20261213-3",
+    "cat": "collection",
+    "country": "france",
+    "addedAt": "2026-12-13",
+    "person": "リュシル・ヴィジラン",
+    "source": "La Gazette France",
+    "time": "2026年12月21日〜31日受け取り(メス店)",
+    "title": "メゾン・ベルナール・ロワゾー、メス店で楽しむ2026年のビュッシュ・ド・ノエル",
+    "summary": "ブルゴーニュとメジェーヴの山、ふたつの土地へのオマージュを込めた王冠型のビュッシュ・ド・ノエルが登場。",
+    "detail": "シェフ・パティシエのリュシル・ヴィジラン氏が手がけた2026年のビュッシュ・ド・ノエルは、松ぼっくりや森の植物を思わせる凹凸のある王冠形。カシスやブルーベリー、バニラ、松の実を使い、創業の地ブルゴーニュと、グループが新たに出店したメジェーヴの山々の両方へのオマージュとして構成されています。ソーリュー・メジェーヴ・メスの3店舗で販売され、8人分75ユーロ。メス店ではオンライン予約で12月21日から31日まで受け取り可能です。",
+    "url": "https://www.lagazettefrance.fr/article/noel-2026-la-buche-de-la-maison-bernard-loiseau-se-deguste-a-metz",
+    "image": "images/auto20261213-3.jpg"
+  },
+  {
+    "id": "auto20261214-1",
+    "cat": "collection",
+    "country": "france",
+    "addedAt": "2026-12-14",
+    "person": "ピエール・エルメ",
+    "source": "Toutes les Box",
+    "time": "2027年1月2日〜3日(エピファニー)",
+    "title": "ピエール・エルメ、パネトーネ仕立てのガレット・デ・ロワ「2027」を発表",
+    "summary": "公現祭に向け、パネトーネとショコラのフランを取り入れた2種の新作ガレットが登場する。",
+    "detail": "定番の「ガレット・ブルダルー」や「アンフィニマン・アマンド」に加え、2027年の新作として、パネトーネ生地にオレンジのコンフィとガーナ産チョコレートのアーモンドクリームを合わせた「ガレット・オ・パネトーネ・ショコラ」、ショコラのフランにカカオニブのヌガティーヌを添えた「ガレット・オ・フラン・アンフィニマン・ショコラ」の2品を発表した。価格は4人分38ユーロから12人分78ユーロ。オンライン予約は12月23日開始、店頭販売は1月2日から公現祭である1月3日に向けて行われる。",
+    "url": "https://touteslesbox.fr/pierre-herme-galette-des-rois-2027-panettone-flan-chocolat/",
+    "image": "images/auto20261214-1.jpg"
   }
 ]
